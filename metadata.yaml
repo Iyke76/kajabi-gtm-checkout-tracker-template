@@ -1,0 +1,5 @@
+homepage: "https://iyrexmedia.com/gtm-form-listeners/kajabi-checkout/"
+documentation: "https://iyrexmedia.com/kajabi-conversion-tracking/"
+versions:
+  - sha: 2574ffbaec86560083822b0d7221f3f1c97cf6f5
+    changeNotes: Initial release. Loads the Kajabi GA4 ecommerce tracker v1.3.0 (GA4 ecommerce events from view_item_list to purchase, with optional Enhanced Conversions data).
